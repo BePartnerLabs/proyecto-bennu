@@ -1,6 +1,6 @@
 # Proyecto Bennu
 
-Dossier técnico web del plan de recuperación del Litoral Central: confinamiento de escombros sísmicos y ganancia de 40 hectáreas de tierra firme en Cabo Blanco, Catia La Mar (La Guaira, Venezuela).
+Dossier técnico web del plan de recuperación del Litoral Central: confinamiento de escombros sísmicos y ganancia de 37,5 hectáreas de tierra firme en Cabo Blanco, Catia La Mar (La Guaira, Venezuela).
 
 Propuesta de la Facultad de Ingeniería de la UCV, la Fundación UCV y la Agrupación Banco de Talentos, coordinada por el Ing. Jorge Yánez Caires.
 
