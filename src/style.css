@@ -402,6 +402,9 @@ footer{padding:56px 0 72px;}
 .sources li{font-size:0.875rem; color:var(--ink-faint);}
 .sources a{color:var(--ink-soft); text-decoration:underline; text-decoration-color:var(--line);}
 .sources a:hover{color:var(--ember); text-decoration-color:var(--ember);}
+.site-credit{margin:40px auto 0; max-width:64ch; text-align:center; font-size:0.8125rem; color:var(--ink-faint);}
+.site-credit a{color:var(--ink-soft); font-weight:600; text-decoration:underline; text-decoration-color:var(--line);}
+.site-credit a:hover{color:var(--ember); text-decoration-color:var(--ember);}
 
 /* zoom / lightbox */
 .photo-band img, .photo-pair img, .diagram-frame img, .diagram-frame svg{cursor:zoom-in;}
